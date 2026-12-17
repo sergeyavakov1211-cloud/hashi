@@ -1,0 +1,14 @@
+# shuffle_wallets: перемешать порядок перед прогоном (рандомизация аккаунтов)
+shuffle_wallets: true
+
+# tasks: true — параллельно (семафор max_concurrent), false — строго по одному
+# При нагрузке на CapMonster Turnstile лучше 3–5; 10+ даёт чаще timeout
+tasks: true
+max_concurrent: 2
+
+# Фиксированный seed для воспроизводимого shuffle (null = каждый раз новый порядок)
+random_seed: null
+
+# Случайная задержка перед стартом каждого аккаунта (секунды), 0 = без паузы
+inter_account_delay_min_sec: 0
+inter_account_delay_max_sec: 30

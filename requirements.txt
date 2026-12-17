@@ -1,0 +1,6 @@
+curl-cffi>=0.7.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+cryptography>=42.0.0
+PyYAML>=6.0.0
+bit>=0.8.0
